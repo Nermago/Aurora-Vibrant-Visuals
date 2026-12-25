@@ -53,7 +53,7 @@ Por ahora no hay versión para celulares ni consolas.
 4. Elige las partes y contesta la pregunta del End. Tarda 1 o 2 minutos.
 5. Abre Minecraft y elige **Vibrant Visuals** en *Ajustes > Video*.
 
-> **¿Windows o tu antivirus dicen que puede ser peligroso?** Puede pasar, porque el instalador no tiene firma digital y pide permiso de administrador. No es un virus: solo modifica archivos de Minecraft y, si te faltan, instala Python y Lazurite. Todo su código está a la vista en la carpeta `archivos`. Si sale "Windows protegió su PC", pulsa **Más información > Ejecutar de todas formas**, solo si lo descargaste de esta página. No apagues tu antivirus: si lo bloquea, avísame en *Issues*.
+> **¿Windows o tu antivirus dicen que puede ser peligroso?** Puede pasar, porque el instalador no tiene firma digital y pide permiso de administrador. No es un virus: solo modifica archivos de Minecraft y, si te faltan, instala Python y Lazurite. El código de Aurora está a la vista en la carpeta `archivos`; lo único ya compilado es la herramienta de Microsoft, en `archivos/dxc`. Si sale "Windows protegió su PC", pulsa **Más información > Ejecutar de todas formas**, solo si lo descargaste de esta página. No apagues tu antivirus: si lo bloquea, avísame en *Issues*.
 
 **Recomendado:** apaga **Renderizar nubes** en *Ajustes > Video*, para que no se encimen las nubes del juego. Lo demás déjalo a tu gusto.
 
@@ -121,7 +121,7 @@ There is no mobile or console version for now.
 4. Pick the parts and answer the question about the End. It takes 1 or 2 minutes.
 5. Open Minecraft and choose **Vibrant Visuals** in *Settings > Video*.
 
-> **Does Windows or your antivirus say it may be dangerous?** That can happen because the installer is not digitally signed and asks for administrator permission. It is not a virus: it only modifies Minecraft files and, if missing, installs Python and Lazurite. All of its code can be read in the `archivos` folder. If you see "Windows protected your PC", click **More info > Run anyway**, only if you downloaded it from this page. Don't turn off your antivirus: if it blocks the installer, let me know in *Issues*.
+> **Does Windows or your antivirus say it may be dangerous?** That can happen because the installer is not digitally signed and asks for administrator permission. It is not a virus: it only modifies Minecraft files and, if missing, installs Python and Lazurite. Aurora's code can be read in the `archivos` folder; the only compiled part is Microsoft's tool, in `archivos/dxc`. If you see "Windows protected your PC", click **More info > Run anyway**, only if you downloaded it from this page. Don't turn off your antivirus: if it blocks the installer, let me know in *Issues*.
 
 **Recommended:** turn off **Render Clouds** in *Settings > Video* so the game's clouds don't overlap. Leave everything else as you like.
 
