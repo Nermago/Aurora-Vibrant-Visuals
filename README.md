@@ -49,7 +49,7 @@ Por ahora no hay versión para celulares ni consolas.
 
 1. Instala **Python** si no lo tienes (ver arriba) y cierra Minecraft.
 2. Descarga **Aurora_VV_Windows.zip** y descomprímelo completo.
-3. Haz doble clic en `Instalar_Aurora_VV.bat` y acepta el permiso de administrador.
+3. Abre la carpeta `Aurora Vibrant Visuals`, haz doble clic en `Instalar_Aurora_VV.bat` y acepta el permiso de administrador.
 4. Elige las partes y contesta la pregunta del End. Tarda 1 o 2 minutos.
 5. Abre Minecraft y elige **Vibrant Visuals** en *Ajustes > Video*.
 
@@ -117,7 +117,7 @@ There is no mobile or console version for now.
 
 1. Install **Python** if you don't have it (see above) and close Minecraft.
 2. Download **Aurora_VV_Windows.zip** and extract all of it.
-3. Double-click `Instalar_Aurora_VV.bat` and accept the administrator prompt.
+3. Open the `Aurora Vibrant Visuals` folder, double-click `Instalar_Aurora_VV.bat` and accept the administrator prompt.
 4. Pick the parts and answer the question about the End. It takes 1 or 2 minutes.
 5. Open Minecraft and choose **Vibrant Visuals** in *Settings > Video*.
 
