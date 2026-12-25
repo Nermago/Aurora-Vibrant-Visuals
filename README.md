@@ -40,14 +40,14 @@ Estos packs son de sus autores y no vienen incluidos.
 
 - Windows 10 u 11 y Minecraft Bedrock con **Vibrant Visuals** funcionando.
 - Una tarjeta de video con **DirectX 12**.
-- **Python 3.10 o más nuevo**, gratis en [python.org](https://www.python.org/downloads/). Instálalo antes de empezar.
+- **Python** (gratis). Recomendado: [**Python 3.12.10** de 64 bits](https://www.python.org/downloads/release/python-31210/). En esa página baja hasta *Files*, descarga **Windows installer (64-bit)**, ábrelo y pulsa **Install Now**. Solo instálalo: no cambies ninguna opción. Si ya tienes Python 3.10 o más nuevo, no hace falta.
 - Internet la primera vez, para bajar Lazurite.
 
 Por ahora no hay versión para celulares ni consolas.
 
 ## Cómo se instala
 
-1. Cierra Minecraft.
+1. Instala **Python** si no lo tienes (ver arriba) y cierra Minecraft.
 2. Descarga **Aurora_VV_Windows.zip** y descomprímelo completo.
 3. Haz doble clic en `Instalar_Aurora_VV.bat` y acepta el permiso de administrador.
 4. Elige las partes y contesta la pregunta del End. Tarda 1 o 2 minutos.
@@ -108,14 +108,14 @@ The nebula is added to the sky of your pack, so its fog and flashes stay visible
 
 - Windows 10 or 11 and Minecraft Bedrock with **Vibrant Visuals** working.
 - A graphics card with **DirectX 12**.
-- **Python 3.10 or newer**, free at [python.org](https://www.python.org/downloads/). Install it before you start.
+- **Python** (free). Recommended: [**Python 3.12.10**, 64-bit](https://www.python.org/downloads/release/python-31210/). On that page scroll down to *Files*, download **Windows installer (64-bit)**, open it and click **Install Now**. Just install it: don't change any option. If you already have Python 3.10 or newer, skip this.
 - Internet the first time, to download Lazurite.
 
 There is no mobile or console version for now.
 
 ## How to install
 
-1. Close Minecraft.
+1. Install **Python** if you don't have it (see above) and close Minecraft.
 2. Download **Aurora_VV_Windows.zip** and extract all of it.
 3. Double-click `Instalar_Aurora_VV.bat` and accept the administrator prompt.
 4. Pick the parts and answer the question about the End. It takes 1 or 2 minutes.
