@@ -18,6 +18,7 @@ Tú eliges qué partes instalar:
 | **1. Nubes y cielo** | Nubes con volumen que también se reflejan, cielo cerrado con lluvia, arcoíris cuando llueve de día y auroras boreales algunas noches |
 | **2. Viento** | Se mueven de verdad las hojas, el pasto, las flores, los cultivos, las lianas y los faroles colgados |
 | **3. Charcos** | Con lluvia, el suelo a cielo abierto se moja y refleja |
+| **Olas (opcional)** | El instalador te pregunta: dejar las olas de tu pack o poner las de Aurora, más marcadas |
 | **End (opcional)** | El instalador te pregunta: dejar el de tu pack, una **nebulosa morada** o un **agujero negro con planetas** |
 
 ![Hojas y lianas moviéndose con el viento](imagenes/viento.gif)
@@ -50,7 +51,7 @@ Por ahora no hay versión para celulares ni consolas.
 1. Instala **Python** si no lo tienes (ver arriba) y cierra Minecraft.
 2. Descarga **Aurora_VV_Windows.zip** y descomprímelo completo.
 3. Abre la carpeta `Aurora Vibrant Visuals`, haz doble clic en `Instalar_Aurora_VV.bat` y acepta el permiso de administrador.
-4. Elige las partes y contesta la pregunta del End. Tarda 1 o 2 minutos.
+4. Elige las partes y contesta las preguntas de las olas y del End. Tarda 1 o 2 minutos.
 5. Abre Minecraft y elige **Vibrant Visuals** en *Ajustes > Video*.
 
 > **¿Windows o tu antivirus dicen que puede ser peligroso?** Puede pasar, porque el instalador no tiene firma digital y pide permiso de administrador. No es un virus: solo modifica archivos de Minecraft y, si te falta, baja Lazurite. El código de Aurora está a la vista en la carpeta `archivos`; lo único ya compilado es la herramienta de Microsoft, en `archivos/dxc`. Si sale "Windows protegió su PC", pulsa **Más información > Ejecutar de todas formas**, solo si lo descargaste de esta página. No apagues tu antivirus: si lo bloquea, avísame en *Issues*.
@@ -98,6 +99,7 @@ You choose which parts to install:
 | **1. Clouds and sky** | Volumetric clouds that also show in reflections, overcast skies in rain, rainbows in daytime rain and northern lights on some nights |
 | **2. Wind** | Leaves, grass, flowers, crops, vines and hanging lanterns really move |
 | **3. Puddles** | Ground under open sky gets wet and reflective in the rain |
+| **Waves (optional)** | The installer asks: keep the waves from your pack or use Aurora's stronger ones |
 | **The End (optional)** | The installer asks: keep the one from your pack, a **purple nebula**, or a **black hole with planets** |
 
 ![Leaves and vines moving in the wind](imagenes/viento.gif)
@@ -118,7 +120,7 @@ There is no mobile or console version for now.
 1. Install **Python** if you don't have it (see above) and close Minecraft.
 2. Download **Aurora_VV_Windows.zip** and extract all of it.
 3. Open the `Aurora Vibrant Visuals` folder, double-click `Instalar_Aurora_VV.bat` and accept the administrator prompt.
-4. Pick the parts and answer the question about the End. It takes 1 or 2 minutes.
+4. Pick the parts and answer the questions about the waves and the End. It takes 1 or 2 minutes.
 5. Open Minecraft and choose **Vibrant Visuals** in *Settings > Video*.
 
 > **Does Windows or your antivirus say it may be dangerous?** That can happen because the installer is not digitally signed and asks for administrator permission. It is not a virus: it only modifies Minecraft files and, if missing, downloads Lazurite. Aurora's code can be read in the `archivos` folder; the only compiled part is Microsoft's tool, in `archivos/dxc`. If you see "Windows protected your PC", click **More info > Run anyway**, only if you downloaded it from this page. Don't turn off your antivirus: if it blocks the installer, let me know in *Issues*.
